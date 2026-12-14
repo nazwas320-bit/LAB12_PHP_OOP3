@@ -1,0 +1,2 @@
+# Aplikasi ini menggunakan routing query-string melalui index.php.
+# mod_rewrite tidak diperlukan untuk menjalankannya.

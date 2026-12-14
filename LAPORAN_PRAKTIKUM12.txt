@@ -1,0 +1,12 @@
+CHECKLIST PENGUMPULAN PRAKTIKUM 12
+
+[ ] Screenshot JSON endpoint GET
+[ ] Screenshot halaman demo Fetch dan daftar artikel
+[ ] Screenshot hasil tambah artikel
+[ ] Screenshot DevTools Network untuk GET dan POST
+[ ] Screenshot pengujian tanpa login (401)
+[ ] Screenshot input tidak valid (400)
+[ ] Screenshot data tersimpan di phpMyAdmin
+[ ] README.md berisi endpoint, method, format request/response, autentikasi, cara menjalankan, jawaban pemahaman, dan debugging
+
+Catatan: gunakan database project Praktikum 10–11 yang sudah ada. Jangan menjalankan migrasi ulang atau membuat tabel duplikat bila tabel telah tersedia.
